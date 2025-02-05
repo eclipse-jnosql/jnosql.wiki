@@ -48,7 +48,11 @@ openjdk version "21.0.1" 2023-10-17 LTS OpenJDK Runtime Environment Temurin-21.0
 
 ### Environments
 
--
+```
+❯  uname -a
+
+Darwin Otavios-MacBook-Pro.local 24.3.0 Darwin Kernel Version 24.3.0: Thu Jan  2 20:24:22 PST 2025; root:xnu-11215.81.4~3/RELEASE_ARM64_T6041 arm64
+```
 
 ### Eclipse Foundation Technology Compatibility Kit License (EFTL)
 
