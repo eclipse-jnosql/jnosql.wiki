@@ -22,14 +22,29 @@ Jakarta Data 1.0.1 TCK https://download.eclipse.org/ee4j/data/jakartaee11/staged
 
 ## Technology Compatibility Kit (TCK) Results
 
+```
+[INFO] Tests run: 73, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.988 s - in org.eclipse.jnosql.tck.MyEntityTests
+[INFO]
+[INFO] Results:
+[INFO]
+[INFO] Tests run: 74, Failures: 0, Errors: 0, Skipped: 0
+
+```
+
+[tck-result.txt](https://github.com/user-attachments/files/18674789/tck-result.txt)
+
 
 ## Additional Specification Requirements
-None
+
+**None**
 
 ## Java Runtime(s)
+
+```
 openjdk version "17.0.4.1" 2022-08-12 OpenJDK Runtime Environment Temurin-17.0.4.1+1 (build 17.0.4.1+1) OpenJDK 64-Bit Server VM Temurin-17.0.4.1+1 (build 17.0.4.1+1, mixed mode
 
 openjdk version "21.0.1" 2023-10-17 LTS OpenJDK Runtime Environment Temurin-21.0.1+12 (build 21.0.1+12-LTS) OpenJDK 64-Bit Server VM Temurin-21.0.1+12 (build 21.0.1+12-LTS, mixed mode)
+```
 
 ### Environments
 
