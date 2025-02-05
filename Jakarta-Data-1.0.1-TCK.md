@@ -11,6 +11,7 @@ Eclipse JNoSQL 1.1.4: https://github.com/eclipse-jnosql/jnosql/releases/tag/1.1.
 Jakarta Data 1.0.1
 
 ## Technology Compatibility Kit (TCK)
+
 Jakarta Data 1.0.1 TCK https://download.eclipse.org/ee4j/data/jakartaee11/staged/eftl/
 
 ## Technology Compatibility Kit (TCK) Validation
