@@ -44,44 +44,33 @@ OS name: "mac os x", version: "15.3", arch: "aarch64", family: "mac"
 [INFO] -------------------------------------------------------
 [INFO]  T E S T S
 [INFO] -------------------------------------------------------
-[INFO] Running jakarta.nosql.tck.basic.BasicConverterFieldTemplateTest
-[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.281 s -- in jakarta.nosql.tck.basic.BasicConverterFieldTemplateTest
-[INFO] Running jakarta.nosql.tck.basic.BasicEnumFieldTemplateTest
-[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.108 s -- in jakarta.nosql.tck.basic.BasicEnumFieldTemplateTest
-[INFO] Running jakarta.nosql.tck.basic.BasicIterableEntityTemplateTest
-[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.209 s -- in jakarta.nosql.tck.basic.BasicIterableEntityTemplateTest
-[INFO] Running jakarta.nosql.tck.basic.BasicTemplateInheritanceTest
-[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.092 s -- in jakarta.nosql.tck.basic.BasicTemplateInheritanceTest
-[INFO] Running jakarta.nosql.tck.basic.BasicTemplateMappedSuperclassTest
-[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.068 s -- in jakarta.nosql.tck.basic.BasicTemplateMappedSuperclassTest
-[INFO] Running jakarta.nosql.tck.basic.BasicTemplateRecordTest
-[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.062 s -- in jakarta.nosql.tck.basic.BasicTemplateRecordTest
-[INFO] Running jakarta.nosql.tck.basic.BasicTemplateTest
-[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.054 s -- in jakarta.nosql.tck.basic.BasicTemplateTest
-[INFO] Running jakarta.nosql.tck.delete.DeleteFieldConvertTest
-[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.064 s -- in jakarta.nosql.tck.delete.DeleteFieldConvertTest
-[INFO] Running jakarta.nosql.tck.delete.DeleteRecordTest
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.088 s -- in jakarta.nosql.tck.delete.DeleteRecordTest
-[INFO] Running jakarta.nosql.tck.delete.DeleteTemplateInheritanceTest
-[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.127 s -- in jakarta.nosql.tck.delete.DeleteTemplateInheritanceTest
-[INFO] Running jakarta.nosql.tck.delete.DeleteTemplateMappedSuperclassTest
-[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.069 s -- in jakarta.nosql.tck.delete.DeleteTemplateMappedSuperclassTest
-[INFO] Running jakarta.nosql.tck.delete.DeleteTemplateTest
-[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.071 s -- in jakarta.nosql.tck.delete.DeleteTemplateTest
-[INFO] Running jakarta.nosql.tck.select.SelectEnumTest
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 s -- in jakarta.nosql.tck.select.SelectEnumTest
-[INFO] Running jakarta.nosql.tck.select.SelectFieldConvertTest
-[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.040 s -- in jakarta.nosql.tck.select.SelectFieldConvertTest
-[INFO] Running jakarta.nosql.tck.select.SelectMappedSuperclassTest
-[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.083 s -- in jakarta.nosql.tck.select.SelectMappedSuperclassTest
-[INFO] Running jakarta.nosql.tck.select.SelectNegateTemplateTest
-[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.072 s -- in jakarta.nosql.tck.select.SelectNegateTemplateTest
-[INFO] Running jakarta.nosql.tck.select.SelectRecordTest
-[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.044 s -- in jakarta.nosql.tck.select.SelectRecordTest
-[INFO] Running jakarta.nosql.tck.select.SelectTemplateInheritanceTest
-[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.077 s -- in jakarta.nosql.tck.select.SelectTemplateInheritanceTest
-[INFO] Running jakarta.nosql.tck.select.SelectTemplateTest
-[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.103 s -- in jakarta.nosql.tck.select.SelectTemplateTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.068 s -- in ee.jakarta.tck.nosql.basic.BasicTemplateRecordTest
+[INFO] Running ee.jakarta.tck.nosql.basic.BasicTemplateTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.050 s -- in ee.jakarta.tck.nosql.basic.BasicTemplateTest
+[INFO] Running ee.jakarta.tck.nosql.delete.DeleteFieldConvertTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.060 s -- in ee.jakarta.tck.nosql.delete.DeleteFieldConvertTest
+[INFO] Running ee.jakarta.tck.nosql.delete.DeleteRecordTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.085 s -- in ee.jakarta.tck.nosql.delete.DeleteRecordTest
+[INFO] Running ee.jakarta.tck.nosql.delete.DeleteTemplateInheritanceTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.114 s -- in ee.jakarta.tck.nosql.delete.DeleteTemplateInheritanceTest
+[INFO] Running ee.jakarta.tck.nosql.delete.DeleteTemplateMappedSuperclassTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.067 s -- in ee.jakarta.tck.nosql.delete.DeleteTemplateMappedSuperclassTest
+[INFO] Running ee.jakarta.tck.nosql.delete.DeleteTemplateTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.090 s -- in ee.jakarta.tck.nosql.delete.DeleteTemplateTest
+[INFO] Running ee.jakarta.tck.nosql.select.SelectEnumTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.026 s -- in ee.jakarta.tck.nosql.select.SelectEnumTest
+[INFO] Running ee.jakarta.tck.nosql.select.SelectFieldConvertTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.049 s -- in ee.jakarta.tck.nosql.select.SelectFieldConvertTest
+[INFO] Running ee.jakarta.tck.nosql.select.SelectMappedSuperclassTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.096 s -- in ee.jakarta.tck.nosql.select.SelectMappedSuperclassTest
+[INFO] Running ee.jakarta.tck.nosql.select.SelectNegateTemplateTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.082 s -- in ee.jakarta.tck.nosql.select.SelectNegateTemplateTest
+[INFO] Running ee.jakarta.tck.nosql.select.SelectRecordTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.049 s -- in ee.jakarta.tck.nosql.select.SelectRecordTest
+[INFO] Running ee.jakarta.tck.nosql.select.SelectTemplateInheritanceTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.090 s -- in ee.jakarta.tck.nosql.select.SelectTemplateInheritanceTest
+[INFO] Running ee.jakarta.tck.nosql.select.SelectTemplateTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.102 s -- in ee.jakarta.tck.nosql.select.SelectTemplateTest
 [INFO] 
 [INFO] Results:
 [INFO] 
