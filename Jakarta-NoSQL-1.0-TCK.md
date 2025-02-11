@@ -40,6 +40,8 @@ OS name: "mac os x", version: "15.3", arch: "aarch64", family: "mac"
 
 ### Technology Compatibility Kit (TCK) Results
 
+#### Java 17
+
 ```
 [INFO] -------------------------------------------------------
 [INFO]  T E S T S
@@ -78,6 +80,49 @@ OS name: "mac os x", version: "15.3", arch: "aarch64", family: "mac"
 ```
 
 [tck-test-java-17.txt](https://github.com/user-attachments/files/18747867/tck-test-java-17.txt)
+
+
+
+#### Java 21
+
+```
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.068 s -- in ee.jakarta.tck.nosql.basic.BasicTemplateRecordTest
+[INFO] Running ee.jakarta.tck.nosql.basic.BasicTemplateTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.050 s -- in ee.jakarta.tck.nosql.basic.BasicTemplateTest
+[INFO] Running ee.jakarta.tck.nosql.delete.DeleteFieldConvertTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.060 s -- in ee.jakarta.tck.nosql.delete.DeleteFieldConvertTest
+[INFO] Running ee.jakarta.tck.nosql.delete.DeleteRecordTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.085 s -- in ee.jakarta.tck.nosql.delete.DeleteRecordTest
+[INFO] Running ee.jakarta.tck.nosql.delete.DeleteTemplateInheritanceTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.114 s -- in ee.jakarta.tck.nosql.delete.DeleteTemplateInheritanceTest
+[INFO] Running ee.jakarta.tck.nosql.delete.DeleteTemplateMappedSuperclassTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.067 s -- in ee.jakarta.tck.nosql.delete.DeleteTemplateMappedSuperclassTest
+[INFO] Running ee.jakarta.tck.nosql.delete.DeleteTemplateTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.090 s -- in ee.jakarta.tck.nosql.delete.DeleteTemplateTest
+[INFO] Running ee.jakarta.tck.nosql.select.SelectEnumTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.026 s -- in ee.jakarta.tck.nosql.select.SelectEnumTest
+[INFO] Running ee.jakarta.tck.nosql.select.SelectFieldConvertTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.049 s -- in ee.jakarta.tck.nosql.select.SelectFieldConvertTest
+[INFO] Running ee.jakarta.tck.nosql.select.SelectMappedSuperclassTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.096 s -- in ee.jakarta.tck.nosql.select.SelectMappedSuperclassTest
+[INFO] Running ee.jakarta.tck.nosql.select.SelectNegateTemplateTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.082 s -- in ee.jakarta.tck.nosql.select.SelectNegateTemplateTest
+[INFO] Running ee.jakarta.tck.nosql.select.SelectRecordTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.049 s -- in ee.jakarta.tck.nosql.select.SelectRecordTest
+[INFO] Running ee.jakarta.tck.nosql.select.SelectTemplateInheritanceTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.090 s -- in ee.jakarta.tck.nosql.select.SelectTemplateInheritanceTest
+[INFO] Running ee.jakarta.tck.nosql.select.SelectTemplateTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.102 s -- in ee.jakarta.tck.nosql.select.SelectTemplateTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 112, Failures: 0, Errors: 0, Skipped: 0
+```
+
+[tck-test-java-21.txt](https://github.com/user-attachments/files/18747899/tck-test-java-21.txt)
 
 
 ### Additional Specification Requirements
