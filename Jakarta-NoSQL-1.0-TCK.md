@@ -88,7 +88,8 @@ OS name: "mac os x", version: "15.3", arch: "aarch64", family: "mac"
 [INFO] Tests run: 112, Failures: 0, Errors: 0, Skipped: 0
 ```
 
-[tck-result.txt](https://github.com/user-attachments/files/18465809/tck-result.txt)
+[tck-test-java-17.txt](https://github.com/user-attachments/files/18747867/tck-test-java-17.txt)
+
 
 ### Additional Specification Requirements
 
