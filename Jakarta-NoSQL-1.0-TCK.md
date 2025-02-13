@@ -18,7 +18,7 @@ Jakarta NoSQL 1.0: https://download.eclipse.org/nosql/1.0/
 
 ```
 shasum -a256   nosql-1-0-0-tck.zip
-72a9452159f5643c5c4b0d726f8a985a95012556bb52066e8da4ec9d6a1897d6  nosql-1-0-0-tck.zip
+2e93802a82955a9ec0f06b3bc9033979c94c35e48e62ce379f74235adb61ac18  nosql-1-0-0-tck.zip
 ```
 
 ## Additional Specification Requirements
